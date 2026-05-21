@@ -1,0 +1,6 @@
+interface:
+  display_name: "Business Research Writing"
+  short_description: "Empirical business paper writing, identification, robustness, and reviewer response support."
+  default_prompt: "Use $business-research-writing to revise this empirical business paper section for journal submission."
+policy:
+  allow_implicit_invocation: true
